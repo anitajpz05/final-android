@@ -1,0 +1,12 @@
+# Ejecutable de PocketBase: se descarga aparte (ver README)
+pocketbase
+pocketbase.exe
+*.zip
+# pb_data SI se versiona (trae los datos de prueba); solo se excluye lo temporal
+pb_data/auxiliary.db*
+pb_data/backups/
+pb_data/.notify/
+pb_data/*.db-shm
+pb_data/*.db-wal
+.idea/
+.vscode/

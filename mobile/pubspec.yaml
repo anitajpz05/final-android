@@ -1,0 +1,24 @@
+name: agroacopio
+description: AgroAcopio - aplicación de productores del centro de acopio.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  pocketbase: ^0.25.0        # SDK oficial de PocketBase para Dart
+  http: ^1.3.0               # MultipartFile para subir las fotos
+  shared_preferences: ^2.3.0 # código de productor y caché sin conexión
+  image_picker: ^1.1.2       # cámara y galería
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
