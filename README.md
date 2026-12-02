@@ -1,7 +1,6 @@
 # AgroAcopio
 
-Plataforma de gestión de un centro de acopio agropecuario.
-Prueba Final (1ra convocatoria) · Programación para Dispositivos Móviles y Programación Web · Ingeniería Informática, 3er año.
+Plataforma de gestión de un centro de acopio agropecuario. 
 
 Tres piezas que comparten los mismos datos y **no se comunican entre sí**: todo pasa por el servidor.
 
